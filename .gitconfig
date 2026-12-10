@@ -1,0 +1,6 @@
+[user]
+	name = Dilara Romero
+	email = dilara-romero11@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
